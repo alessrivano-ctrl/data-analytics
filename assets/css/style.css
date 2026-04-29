@@ -1,0 +1,74 @@
+/* Custom styles for responsive design */
+@media (max-width: 768px) {
+  .content-wrapper {
+    margin-left: 0 !important;
+  }
+  
+  .main-sidebar {
+    transform: translate(-250px, 0);
+  }
+  
+  .sidebar-open .main-sidebar {
+    transform: translate(0, 0);
+  }
+  
+  .card {
+    margin-bottom: 1rem;
+  }
+}
+
+/* Chart container styles */
+.chart-container {
+  position: relative;
+  margin: auto;
+  height: 320px;
+  width: 100%;
+}
+
+.chart-card .card-header {
+  min-height: 72px;
+}
+
+.chart-card .card-title {
+  display: block;
+  float: none;
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.chart-type {
+  color: #64748b;
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.25rem;
+  text-transform: uppercase;
+}
+
+/* Table responsive styles */
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Card hover effect */
+.card {
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Info box hover effect */
+.info-box {
+  transition: transform 0.2s;
+}
+
+.info-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+} 
